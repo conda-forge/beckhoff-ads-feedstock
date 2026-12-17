@@ -1,7 +1,7 @@
 context:
   name: beckhoff-ads
   tag: 113.0.36-1
-  version: ${{ tag | replace('-', '.') }}
+  version: "113.0.38-1"
 
 recipe:
   name: ${{ name }}
